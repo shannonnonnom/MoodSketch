@@ -10,10 +10,43 @@
 		7C36A4132EC6C98C00D6B0E4 /* MoodSketch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoodSketch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7C36A4452EC6CB0900D6B0E4 /* Exceptions for "View" folder in "MoodSketch" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				SketchCanvasView.swift,
+			);
+			target = 7C36A4122EC6C98C00D6B0E4 /* MoodSketch */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7C36A4152EC6C98C00D6B0E4 /* MoodSketch */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MoodSketch;
+			sourceTree = "<group>";
+		};
+		7C36A4212EC6C9AE00D6B0E4 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7C36A42C2EC6CA2C00D6B0E4 /* ViewModels */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7C36A4342EC6CA7100D6B0E4 /* View */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7C36A4452EC6CB0900D6B0E4 /* Exceptions for "View" folder in "MoodSketch" target */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		7C36A44A2EC6CB6300D6B0E4 /* Utils */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Utils;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +67,10 @@
 			children = (
 				7C36A4152EC6C98C00D6B0E4 /* MoodSketch */,
 				7C36A4142EC6C98C00D6B0E4 /* Products */,
+				7C36A4212EC6C9AE00D6B0E4 /* Models */,
+				7C36A42C2EC6CA2C00D6B0E4 /* ViewModels */,
+				7C36A4342EC6CA7100D6B0E4 /* View */,
+				7C36A44A2EC6CB6300D6B0E4 /* Utils */,
 			);
 			sourceTree = "<group>";
 		};
@@ -62,6 +99,10 @@
 			);
 			fileSystemSynchronizedGroups = (
 				7C36A4152EC6C98C00D6B0E4 /* MoodSketch */,
+				7C36A4212EC6C9AE00D6B0E4 /* Models */,
+				7C36A42C2EC6CA2C00D6B0E4 /* ViewModels */,
+				7C36A4342EC6CA7100D6B0E4 /* View */,
+				7C36A44A2EC6CB6300D6B0E4 /* Utils */,
 			);
 			name = MoodSketch;
 			packageProductDependencies = (
